@@ -1,7 +1,7 @@
-### Activate venv
-$ source venv/bin/activate
+### Activate venv<br />
+$ source venv/bin/activate<br />
 
-### Environment Config
-export APP_SETTINGS="config.DevelopmentConfig" . 
-export DATABASE_URL="postgresql://postgres:123456@localhost/engramar"
+### Environment Config<br />
+export APP_SETTINGS="config.DevelopmentConfig"<br /> 
+export DATABASE_URL="postgresql://postgres:123456@localhost/engramar"<br />
 
