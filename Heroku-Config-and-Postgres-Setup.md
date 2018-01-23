@@ -1,7 +1,11 @@
 ### # Config
 
-(venv) F:\OPEND>heroku config
+(venv) F:\OPEND>heroku config:set APP_SETTINGS=config.ProductionConfig --remote
+heroku
+Setting APP_SETTINGS and restarting opend1... done, v5
+APP_SETTINGS: config.ProductionConfig
 
+(venv) F:\OPEND>
 ### # Postgres
 
 (venv) F:\OPEND>heroku config
