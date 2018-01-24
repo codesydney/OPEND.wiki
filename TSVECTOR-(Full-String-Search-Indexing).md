@@ -1,4 +1,4 @@
-Suggestion From Bin Liu 
+Instructions from Bin Liu 
 
 I find a way to improve the performance. Now it take less than 500 ms the search "UNIT 1 1 BURKE ROAD CRONULLA".<br /> 
 Step 1: alter table nsw_addresses add column tsv_address tsvector;<br /> 
