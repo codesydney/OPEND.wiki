@@ -1,0 +1,1 @@
+1. When getting the version from Bin, pip uninstall psycopg2 then install again.
